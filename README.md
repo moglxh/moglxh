@@ -1,90 +1,123 @@
-[Uploading README (4).md…]()
-<div align="center">
+[README (5).md](https://github.com/user-attachments/files/35943952/README.5.md)<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="moglxh: malware and threat analysis, junior, in training" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:0b8f5a&height=200&section=header&text=moglxh&fontSize=68&fontColor=00ff9c&fontAlignY=38&animation=fadeIn&desc=Aiming%20for%20Malware%20Analysis%20%26%20Threat%20Intelligence&descSize=18&descColor=c9d1d9&descAlignY=62" width="100%" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00FF9C&center=true&vCenter=true&width=700&height=50&lines=%24+strings+mystery_binary+%7C+less;Curious+about+how+systems+work.;Building+toward+malware+analysis+%26+threat+intel.;Not+there+yet.+Not+stopping." alt="typing intro" />
-</a>
-
-<br/>
-
-![Kali](https://img.shields.io/badge/Kali-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-
-</div>
+<h3 align="center">I like asking "what is this file actually doing?" and then finding out.</h3>
 
 ---
 
-## About
+## 🧬 Triage report: `moglxh`
 
-BCA Cybersecurity graduate. I learn by doing: hands-on labs, controlled experiments, and taking things apart to see how they work. My goal is a career in **malware analysis and threat intelligence**, and right now I'm building the foundations (Linux, networking, Windows internals, reverse engineering basics) one lab at a time.
+| Field | Value |
+|:--|:--|
+| **Type** | Human, junior, very curious |
+| **Target role** | Malware analysis / threat intelligence (SOC analyst is the way in) |
+| **Daily driver** | Linux (Kali) |
+| **Packed with** | Networking, C/C++, a lot of stubbornness |
+| **Behavior** | Opens things. Reads them. Writes down what they do. |
+| **Verdict** | Not senior. Not pretending to be. Improving every week. |
 
-```console
-$ whoami
-cybersecurity learner
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Animated self-check: what I know, what I'm learning, what I can't do yet" />
+</p>
 
-$ cat goal.txt
-malware analysis + threat intelligence
+---
 
-$ cat method.txt
-Understand → Investigate → Test → Document → Improve
+## 🎛️ Skill meters (the honest version)
+
+```text
+Linux command line      ▰▰▰▰▱   daily driver
+Networking              ▰▰▰▱▱   solid fundamentals
+C / C++                 ▰▰▰▱▱   can read it, can write it
+Pentest basics          ▰▰▰▱▱   TryHackMe Jr Penetration Tester path done
+Bash                    ▰▰▱▱▱   basic scripting
+Python                  ▰▰▱▱▱   light, leveling up
+objdump / strings       ▰▰▱▱▱   used on real binaries
+Wireshark / pcaps       ▰▱▱▱▱   getting started
+Ghidra                  ▰▱▱▱▱   first steps
+Windows internals / PE  ▰▱▱▱▱   just starting
+Binary Ninja            ▱▱▱▱▱   not yet
+Full malware RE         ▱▱▱▱▱   not yet, working on it
 ```
 
-## Learning log
+Meters go up when I've actually done the thing, not when I've watched a video about it.
 
-| Topic | Status |
-|-------|--------|
-| Linux, networking, SSH | ✅ Solid base, always practicing |
-| C / C++, Bash | ✅ Comfortable |
-| Python, JavaScript | 🌱 Still growing |
-| TryHackMe: Jr Penetration Tester | ✅ Completed |
-| `strings`, `objdump` on Linux binaries | ✅ Used regularly |
-| Ghidra / static analysis | 🔨 Just starting |
-| Windows internals + PE format | 🔨 Just starting |
-| Wireshark and packet analysis | 🔨 In progress |
-| SIEM + MITRE ATT&CK | 🗓️ Up next |
+---
 
-## Projects
+## 🔬 How I look at a file
 
-Every project is labeled honestly: **finished**, **in progress**, or **just an idea**.
+```text
+ file ─▶ strings ─▶ objdump -d ─▶ what does it touch? ─▶ write it down
+  │         │            │                  │                   │
+ what    URLs, IPs,   what the code    files, network,     so future me
+ is it?  odd names    really does      processes           (and you) can
+                                                            check my work
+```
 
-| Project | What it is | Status |
-|---------|-----------|--------|
-| [PROJECT-NAME](https://github.com/moglxh/PROJECT-NAME) | One line on what it does | ✅ Done |
-| [PROJECT-NAME](https://github.com/moglxh/PROJECT-NAME) | One line on what it does | 🚧 In progress |
-| [PROJECT-NAME](https://github.com/moglxh/PROJECT-NAME) | One line on what it does | 💡 Idea |
+<details>
+<summary><b>🧪 Lab rules I follow (click)</b></summary>
 
-## Right now
+1. Anything suspicious runs in a **VM**, never on my main machine.
+2. **Snapshot first.** Revert after.
+3. Isolated network. No "just a quick check" on the real one.
+4. If I'm unsure whether it's safe, it isn't. I look at it statically first.
+5. Every finding gets written down, even the boring ones.
 
-- Setting up an isolated analysis lab (VM, snapshots, no network leaks)
-- Reading public malware reports and mapping what I find to MITRE ATT&CK
-- Learning Ghidra by opening small, harmless binaries
-- Planning my first write-up
+</details>
 
-## Activity
+<details>
+<summary><b>📚 What I can do right now (click)</b></summary>
 
-<div align="center">
+- Identify a file's type and poke around inside it with `file`, `strings`, `objdump -d` and a few other Linux tools
+- Move around Linux comfortably: files, permissions, processes, SSH
+- Read and write C/C++, and script small things in Bash
+- Run recon and basic exploitation labs (TryHackMe Jr Penetration Tester path)
 
-<img src="https://streak-stats.demolab.com?user=moglxh&theme=radical&hide_border=true&background=0d1117" />
+</details>
 
-</div>
+<details>
+<summary><b>🚧 What I can't do yet, and am working on (click)</b></summary>
 
-## Find me
+- Reverse a real malware sample end to end
+- Use Ghidra or Binary Ninja fluently
+- Read Windows internals and the PE format without a cheat sheet
+- Map behavior to MITRE ATT&CK in my sleep
+- Run a SIEM
 
-<div align="center">
+Listing these on purpose. They're the roadmap.
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/YOUR_USERNAME)
+</details>
 
-<br/>
+---
 
-`>_ "Take it apart. Understand it. Write it down."`
+## 🗺️ Lab queue
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b8f5a,50:302b63,100:0f0c29&height=100&section=footer" width="100%" />
+- [x] Linux + networking foundations
+- [x] TryHackMe: Jr Penetration Tester
+- [ ] Windows internals + PE file format
+- [ ] Ghidra: open small harmless binaries, understand every function
+- [ ] Wireshark: find the beacon in a pcap
+- [ ] MITRE ATT&CK: map a public malware report by hand
+- [ ] First published analysis (small sample, honest write-up)
+- [ ] SOC analyst fundamentals
 
-</div>
+Pinned repos are the real work. Anything unfinished says so in its own README.
+
+---
+
+## 🔐 Side quest
+
+Recruiters and nerds only. Decode this:
+
+```text
+eW91IGZvdW5kIGl0LiBoZWxsbyByZWNydWl0ZXIsIGxldHMgdGFsayBtYWx3YXJlLg==
+```
+
+Hint: `echo '<that string>' | base64 -d`
+
+---
+
+<p align="center">
+  <code>$ exit</code><br/>
+  <sub>Take it apart. Understand it. Write it down.</sub>
+</p>
