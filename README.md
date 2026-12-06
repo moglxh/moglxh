@@ -1,9 +1,9 @@
-[Uploading README (7).md…]()
+(https://github.com/user-attachments/files/35944495/README.8.md)
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="moglxh. Linux, binaries, assembly, red team." />
+  <img src="assets/banner.svg" width="100%" alt="moglxh. Ethical hacking, pentesting, red team." />
 </p>
 
-<p align="center"><code>some things are better found than announced.</code></p>
+<p align="center"><code>hack with permission. document everything.</code></p>
 
 ---
 
@@ -14,21 +14,21 @@ $ whoami
 moglxh
 
 $ uname -a
-Linux · binaries · assembly · red team
+Linux · web · network · red team
 
 $ cat /etc/motd
-find it. understand it. break it (with permission).
+find it. test it. report it.
 ```
 
 ---
 
-## `./disassemble`
+## `./engagement`
 
 <p align="center">
-  <img src="assets/asm.svg" width="100%" alt="Animated disassembly of a tiny x86-64 Linux program that prints a message and exits" />
+  <img src="assets/engagement.svg" width="100%" alt="Animated penetration test phases: recon, enumerate, exploit, impact, report, always inside an authorized scope" />
 </p>
 
-<p align="center"><sub>x86-64 Linux · no libc · just syscalls</sub></p>
+<p align="center"><sub>recon → enumerate → exploit → impact → report · authorized scope only</sub></p>
 
 ---
 
@@ -43,14 +43,16 @@ find it. understand it. break it (with permission).
 │   ├── Python
 │   ├── JavaScript
 │   └── HTML
-├── systems
-│   └── Linux (Kali)
-└── tools
-    ├── nmap
-    ├── wireshark
-    ├── objdump
-    ├── strings
-    └── ssh
+├── platforms
+│   ├── Linux (Kali)
+│   ├── Web
+│   └── Network
+└── domains
+    ├── Offensive security
+    ├── Penetration testing
+    ├── Red teaming
+    ├── Web application security
+    └── Network security
 ```
 
 ---
