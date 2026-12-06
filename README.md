@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="moglxh. Ethical hacking, pentesting, red team." />
+  <img src="assets/banner.svg" width="100%" alt="moglxh. pentesting, red team." />
 </p>
 
 <p align="center"><code>hack with permission. document everything.</code></p>
