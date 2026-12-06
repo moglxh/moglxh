@@ -1,4 +1,3 @@
-(https://github.com/user-attachments/files/35944495/README.8.md)
 <p align="center">
   <img src="assets/banner.svg" width="100%" alt="moglxh. Ethical hacking, pentesting, red team." />
 </p>
